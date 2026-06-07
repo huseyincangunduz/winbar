@@ -25,6 +25,7 @@
 #include <sys/poll.h>
 #include <random>
 #include <fstream>
+#include <sstream>
 
 void dye_surface(cairo_surface_t *surface, ArgbColor argb_color) {
 #ifdef TRACY_ENABLE

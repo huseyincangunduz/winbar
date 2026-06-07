@@ -17,6 +17,7 @@
 #include <freetype/ftlcdfil.h>
 #include <freetype/ftsynth.h>
 #include <random>
+#include <sstream>
 
 #include FT_GLYPH_H  // This header provides functions like FT_GlyphSlot_Embolden.
 #include <codecvt>
